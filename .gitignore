@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Raw & processed clinical data (download from UCI ML Repository)
+data/
+*.csv
+*.zip
+
+# Generated fold tensors, model checkpoints, OOF caches, and figures
+outputs/
+checkpoints/
+data_folds/
+*.pt
+*.pth
+*.ckpt
+
+# Manuscript & LaTeX files (codebase-only repository)
+*.tex
+*.bib
+*.bbl
+*.blg
+*.aux
+*.log
+*.out
+*.spl
+latex/
+
+# OS / IDE / Secrets
+.DS_Store
+.vscode/
+.idea/
+.env
+*.key
+*.pem
